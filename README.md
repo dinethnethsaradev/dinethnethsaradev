@@ -2,15 +2,19 @@
 
 <img src="assets/header.svg" width="100%" alt="Dineth Nethsara, full-stack developer from Sri Lanka"/>
 
+<h1>Dineth Nethsara | Full-Stack Developer in Sri Lanka</h1>
+
+<p>AI/ML, frontend and backend development, automation, software architecture and networking.<br/>Founder of <a href="https://github.com/deathlegionteamlk">Death Legion Team</a>, an open-source developer collective.</p>
+
 <a href="https://deathlegion.site"><img src="https://img.shields.io/badge/deathlegion.site-1677FF?style=for-the-badge&labelColor=071426" alt="deathlegion.site"/></a> <a href="https://dinethnethsaraportfilio.netlify.app"><img src="https://img.shields.io/badge/Portfolio-FF304F?style=for-the-badge&labelColor=071426" alt="Portfolio"/></a> <img src="https://komarev.com/ghpvc/?username=dinethnethsaradev&label=PROFILE+VIEWS&color=1677FF&style=for-the-badge" alt="Profile views"/>
 
 <img src="assets/terminal.svg" width="860" alt="Terminal introduction"/>
 
 </div>
 
-<img src="assets/section-about.svg" width="100%" alt="About"/>
+## About Dineth Nethsara
 
-I'm a full-stack developer in Sri Lanka, and I founded and captain [Death Legion](https://github.com/deathlegionteamlk).
+I'm Dineth Nethsara, a full-stack developer in Sri Lanka, and I founded and captain [Death Legion](https://github.com/deathlegionteamlk).
 
 Most of what I build with the team falls into a few piles: AI agents, developer tools, self-hosted platforms and Android apps. Now and then it's a programming language or a Brainfuck kernel, because we wanted to know how it would go.
 
@@ -18,7 +22,7 @@ I care about the whole path, from the interface down to the server and the netwo
 
 <!-- Add one line here about what you are learning right now, then remove the comment markers. -->
 
-<img src="assets/section-stack.svg" width="100%" alt="Tech stack"/>
+## Tech stack: TypeScript, Python, Kotlin, Rust, Go
 
 Taken from the team's public repositories.
 
@@ -32,7 +36,7 @@ Taken from the team's public repositories.
 | **DevOps and infra** | <img src="https://skillicons.dev/icons?i=docker,nginx,linux,githubactions&theme=dark" height="44" alt="docker, nginx, linux, githubactions"/> |
 | **Tools** | <img src="https://skillicons.dev/icons?i=git,github,electron,gradle&theme=dark" height="44" alt="git, github, electron, gradle"/> |
 
-<img src="assets/section-projects.svg" width="100%" alt="Projects"/>
+## Open-source projects
 
 Team projects from [deathlegionteamlk](https://github.com/deathlegionteamlk).
 
@@ -47,8 +51,14 @@ Team projects from [deathlegionteamlk](https://github.com/deathlegionteamlk).
 
 </div>
 
-| Also | What it is | Built with |
+| Project | What it is | Built with |
 |:--|:--|:--|
+| [Fraction](https://github.com/deathlegionteamlk/Fraction) | Multi-agent AI task automation, self-hosted | Python, FastAPI, Docker |
+| [hutter](https://github.com/deathlegionteamlk/hutter) | AI coding assistant for the terminal | TypeScript, Electron |
+| [Rivo](https://github.com/deathlegionteamlk/rivo) | Dev server and build tool for Node.js with hot module replacement | JavaScript |
+| [Nexus](https://github.com/deathlegionteamlk/nexus) | A programming language with its own interpreter and package manager | Nexus |
+| [LiyoBoard](https://github.com/deathlegionteamlk/LiyoBoard) | Sinhala, Tamil and English keyboard for Android | Kotlin |
+| [Herobase](https://github.com/deathlegionteamlk/herobase) | Self-hosted Firebase alternative on PostgreSQL | PostgreSQL, Node.js |
 | [dliy-io](https://github.com/deathlegionteamlk/dliy-io) | Self-hosted workflow automation with a visual editor | TypeScript, Next.js, Prisma |
 | [demoxhexadctyl](https://github.com/deathlegionteamlk/demoxhexadctyl) | Game server control panel | Laravel, React, Go, Docker |
 | [deathforge](https://github.com/deathlegionteamlk/deathforge) | AI agent runtime with cgroup sandboxing | Crystal |
@@ -57,7 +67,7 @@ Team projects from [deathlegionteamlk](https://github.com/deathlegionteamlk).
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-<img src="assets/section-activity.svg" width="100%" alt="Activity"/>
+## GitHub activity
 
 <div align="center">
 
@@ -73,7 +83,7 @@ Team projects from [deathlegionteamlk](https://github.com/deathlegionteamlk).
 
 </div>
 
-<img src="assets/section-contact.svg" width="100%" alt="Contact"/>
+## Contact Dineth Nethsara
 
 <div align="center">
 
